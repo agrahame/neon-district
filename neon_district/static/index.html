@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon District</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="layout">
+      <section class="hero">
+        <p class="eyebrow">Slice 1</p>
+        <h1>Neon District</h1>
+        <p class="lede">A deterministic district sim with a raw observer console. Start a seeded run, advance the city by one day, and inspect how pressure moves through the district.</p>
+      </section>
+
+      <section class="controls card">
+        <label for="seed">Seed</label>
+        <input id="seed" type="number" value="1337">
+        <button id="start-run">Start Run</button>
+        <button id="advance-day" disabled>Advance Day</button>
+        <p id="run-meta" class="muted">No run loaded.</p>
+      </section>
+
+      <section class="card">
+        <h2>District Resources</h2>
+        <div id="resources" class="stat-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>Factions</h2>
+        <div id="factions" class="faction-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>Zones</h2>
+        <div id="zones" class="zone-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>Daily Summaries</h2>
+        <ul id="summaries" class="summary-list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Event Log</h2>
+        <ul id="event-log" class="event-list"></ul>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+  </html>
+
